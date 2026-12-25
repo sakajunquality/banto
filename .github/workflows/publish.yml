@@ -49,13 +49,13 @@ jobs:
       # the Action ref when that ref looks like a version, and otherwise from the
       # checkout the ref names — so a commit pin fixes the CLI too, not just the
       # Action.
-      - uses: sakajunquality/bunko@e86da8e8997755386c48c990d1870e681cdfb966 # v0.12.10
+      - uses: sakajunquality/bunko@24e878eeabb86aeb2dfb41cbdabd86df11b32695 # v0.14.0
         with:
           # Same reason as ci.yml: keep in step with `packageManager`.
           bun-version: 1.4.2
 
       - id: build
-        uses: sakajunquality/bunko/build@e86da8e8997755386c48c990d1870e681cdfb966 # v0.12.10
+        uses: sakajunquality/bunko/build@24e878eeabb86aeb2dfb41cbdabd86df11b32695 # v0.14.0
         with:
           # bunko appends `bunko.imageName` from package.json, so this publishes
           # ghcr.io/sakajunquality/banto.
